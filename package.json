@@ -1,0 +1,21 @@
+{
+  "name": "reclaim-intraday-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone 1H reclaim and 5-timeframe intraday signal engine built on DeepScan intelligence components.",
+  "main": "Reclaim-Intraday-Engine.js",
+  "scripts": {
+    "start": "node Reclaim-Intraday-Engine.js",
+    "check": "node --check Reclaim-Intraday-Engine.js"
+  },
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "postgres": "^3.4.5",
+    "ws": "^8.18.0"
+  }
+}
